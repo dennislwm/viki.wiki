@@ -13,6 +13,6 @@
 | Installation and Configuration |                     [Create a `Makefile`][i02]                     |    R,A    |           |
 | Installation and Configuration | [Use `check-jsonschema` to validate your configuration files][i03] |           |    R,A    |
 
-[i01]: Installation.md#create-the-project-structure
-[i02]: Installation.md#create-a-makefile
-[i03]: Installation.md#use-check-jsonschema-to-validate-your-configuration-files
+[i01]: Installation#create-the-project-structure
+[i02]: Installation#create-a-makefile
+[i03]: Installation#use-check-jsonschema-to-validate-your-configuration-files
