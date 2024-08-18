@@ -1,5 +1,3 @@
-# References
-
 The following resources were used as a single-use reference.
 
 |                                         Title                                          |   Type   |    Author    |

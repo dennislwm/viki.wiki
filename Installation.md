@@ -1,5 +1,4 @@
-# Installation and Configuration
-## Create the project structure
+# Create the project structure
 
 This runbook should be performed by the Developer.
 
@@ -24,7 +23,7 @@ viki/
 
 </details>
 
-## Create a `Makefile`
+# Create a `Makefile`
 
 This runbook should be performed by the Developer.
 
@@ -62,7 +61,7 @@ test_verbose:
 
 </details>
 
-## Use `check-jsonschema` to validate your configuration files
+# Use `check-jsonschema` to validate your configuration files
 
 This runbook should be performed by the DevSecOps.
 

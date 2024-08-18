@@ -1,5 +1,4 @@
-# Requirements
-## Local workstation
+# Local workstation
 
 - `check-jsonschema` version 0.26.1 (`python3 -m pip install`)
 - Python 3.11.9 (`pipenv shell --python 3.11`)
