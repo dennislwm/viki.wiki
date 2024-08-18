@@ -1,9 +1,10 @@
 # Get Started with Viki
 
+* [Overview](Overview)
 * [RACI Matrix](#raci-matrix)
-* [Requirements](Requirements.md)
-* [Installation and Configuration](Installation.md)
-* [References](References.md)
+* [Requirements](Requirements)
+* [Installation and Configuration](Installation)
+* [References](References)
 
 # RACI Matrix
 
